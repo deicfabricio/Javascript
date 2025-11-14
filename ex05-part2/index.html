@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia da Semana</title>
+</head>
+<body>
+    <h1>Dia da Semana</h1>
+    <input type="button" value="Ver o Dia de hoje" onclick="diasem()">
+    <div id="res">Resultado...</div>
+   <script>
+    function diasem(){
+        var semana = new Date()
+        var hoje = semana.getDay()
+        var res = document.getElementById("res")
+        switch(hoje){
+            case 0:
+            res.innerHTML = `<p> domingo </p>`
+            break
+            case 1:
+            res.innerHTML = `<p> segunda </p>`
+            break  
+             case 2:
+            res.innerHTML = `<p> terça </p>`
+            break    
+             case 3:
+            res.innerHTML = `<p> quarta </p>`
+              document.body.style.backgroundColor = "lightblue"
+            break    
+             case 4:
+            res.innerHTML = `<p> quinta </p>`
+            break    
+             case 5:
+            res.innerHTML = `<p> sexta </p>`
+            break   
+             case 6:
+            res.innerHTML = `<p> sábado </p>`
+            break    
+             default:
+            res.innerHTML = `<p> [error] dia inválido! </p>`
+            break       
+        }
+
+    }
+   </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detran</title>
+</head>
+<body>
+    <h1>Radar</h1>
+    <h2>Velocidade mínima 60km/h</h2>
+    qual a velocidade:<input type="number" name="txtn" id="txtn">km/h
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="res">Resultado...</div>
+    <script>
+        function verificar(){
+            var txtv = document.getElementById("txtn")
+            var vel = Number(txtv.value)
+            res = document.getElementById("res")
+            if(vel > 60){
+                res.innerHTML = `<p> sua velocidade foi ${vel}km/h. vc foi <strong>MULTADO!</strong> </p>`
+            }
+            res.innerHTML += `<p> dirija sempre usando cinto de segurança </p>`
+        }
+    </script>
+</body>
+</html>

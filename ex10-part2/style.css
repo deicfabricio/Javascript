@@ -1,0 +1,29 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(109, 155, 240);
+}
+
+header h1{
+    text-align: center;
+    color: white;
+}
+
+section{
+    background-color:white;
+    width: 500px;
+    margin: auto;
+    border-radius: 30px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.473);
+}
+
+div{
+  text-align: center;
+}
+
+footer{
+    margin-top: 10px;
+    text-align: center;
+    color: white;
+    font-style: italic;
+}

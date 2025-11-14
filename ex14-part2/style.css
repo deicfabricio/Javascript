@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(87, 144, 163);
+}
+
+header h1{
+    text-align: center;
+    color: white;
+}
+
+section{
+    width: 500px;
+    margin: auto;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.301);
+    padding: 5px;
+}
+
+select{
+    width: 200px;
+}
+
+footer{
+    text-align: center;
+    color: white;
+    font-style: italic;
+    margin-top: 10px;
+}

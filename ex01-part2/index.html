@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>somar</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 610px;
+            background-color:cadetblue;
+        }
+        input#txtn1{
+            height: 40px;
+            width: 70px;
+        }
+
+        input#txtn2{
+             height: 40px;
+            width: 70px;
+        }
+
+        input#botao{
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+
+        div.bloco{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            width: 400px;
+            line-height: 50px;
+           background-color: rgb(74, 128, 128);
+           color: white; 
+        }
+    </style>
+</head>
+<body>
+        <div class="bloco">
+            <h1>SOMAR</h1>
+            <input type="number" name="txtn1" id="txtn1"> +
+            <input type="number" name="txtn2" id="txtn2">
+            <input type="button" value="somar" onclick="somar()" id="botao">
+            <div id="res">Resultado...</div>
+        </div>
+    <script>
+        function somar(){
+            var n1 = document.getElementById("txtn1")
+            var n2 = document.getElementById("txtn2")
+            var n1 = Number(txtn1.value)
+            var n2 = Number(txtn2.value)
+            var s = n1 + n2
+            res = document.getElementById("res")
+            res.innerHTML = `O resultado entre ${n1} e ${n2} é ${s}`
+            res.style.color = "white"
+
+        }
+    </script>
+</body>
+</html>

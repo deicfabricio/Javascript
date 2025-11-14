@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eleições</title>
+</head>
+<body>
+    <h1>Eleições</h1>
+    qual sua idade: <input type="number" name="txtn" id="txtn"> anos
+    <input type="button" value="Verificar" onclick="verificar()">
+    <div id="res">Resultado...</div>
+    <script>
+        function verificar(){
+            var idade = document.getElementById("txtn")
+            Number(idade)
+            var res = document.getElementById("res")
+            if(idade.value < 16){
+                res.innerHTML = `<p> <strong> nao vota </strong> </p>`
+            } else if (idade.value < 18 || idade.value > 65){
+                res.innerHTML = `<p> <strong> voto opcional </strong> </p>`
+            }else{
+                res.innerHTML = `<p> <strong> voto obrigatorio </strong> </p>`
+            }
+
+        }
+    </script>
+</body>
+</html>

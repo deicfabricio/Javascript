@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detran</title>
+</head>
+<body>
+         <h1>Viajando de avião</h1>
+    qual país voce mora: <input type="text" name="mora" id="imora">
+    <input type="button" value="Verificar" onclick="calcular()">
+    <p id="res"></p>
+    <script>
+        function calcular(){
+        var mo_ra = window.document.getElementById("imora")
+        var res = window.document.getElementById ("res")
+        mo_ra = Boolean
+        if(mo_ra == brasil){
+            res.innerHTML = `morando no ${mo_ra} voce é brasileiro`       
+        }else{
+            res.innerHTML = `morando no ${mo_ra} voce é estrangeiro`
+        }
+      }
+    </script>
+</body>
+</html>

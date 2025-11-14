@@ -1,0 +1,28 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(137, 172, 184);
+}
+
+header{
+    text-align: center;
+    color: white;
+}
+
+section{
+    width: 500px;
+    background-color: white;
+    margin: auto;
+    border-radius: 20px;
+}
+
+div{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    color: white;
+    font-style: italic;
+    margin-top: 20px;
+}
